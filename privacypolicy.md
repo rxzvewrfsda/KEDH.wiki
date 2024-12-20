@@ -1,1 +1,35 @@
-APP Privacy Policy This app respects and protects the personal privacy of all users who use the service. In order to provide you with more accurate and personalized services, this Application will use and disclose your Personal Information in accordance with the provisions of this Privacy Policy. However, this request will treat this information with a high degree of care and caution. Unless otherwise specified in this Privacy Policy, this Application will not disclose or provide such information to third parties without your prior consent. This application will update this privacy policy from time to time. If you agree to the App Service Agreement, you are deemed to agree to the entire content of this Privacy Policy. This Privacy Policy is an integral part of this Application Services Agreement. Scope of use (a) When registering for an account for this Application, the personal registration information you provide in accordance with the requirements of this Application; (b) when you use the web services of this Application or visit the websites of this Application Platform, information about your browser and computer that this Application automatically receives and records, including but not limited to your IP address, browser type, data such as language used, date and time of access, information about hardware and software features and website records that you need; (c) Users' Personal Data obtained by this Application from business partners through legal channels. You understand and agree that this Privacy Policy does not apply to the following information: (a) information about keywords you enter when using the search service provided by this Application Platform; (b) relevant information and data collected by this Application that you post on this Application, including, but not limited to, participant activities, transaction information and evaluation details; (c) Violation of the law or violation of the rules of this Application and the actions that this Application has taken against you. Use of Information (a) This Application will not provide, sell, rent, share or trade your personal information to any unrelated third party unless you have obtained your consent in advance, or to a third party and this Application (including these affiliate applications) individually or jointly Provide Services to you and after termination of the Service, access to all such materials, including materials to which it has previously had access, will be prohibited. (b) This application also does not allow any third party to collect, modify, sell or distribute your personal information free of charge in any way. If any user of this application platform engages in the above activities, this application has the right to immediately terminate the service contract with the user. (c) In order to provide services to users, this Application may use your Personal Data to provide information that is of interest to you, including, but not limited to, sending information about products and services, or share information with app partners for their convenience Send information about their products and services (the latter requires your prior consent). In the following cases, this Application will disclose your Personal Data, in whole or in part, to your personal wishes or as required by law: (a) with your prior consent to third parties; (b) In order to provide the products and services you have requested, it is necessary to share your personal data with third parties; (c) third parties or administrative or judicial authorities, in accordance with applicable law or requirements; (d) If you breach any applicable Chinese laws, regulations or this Application Service Agreement or related rules, you must disclose them to a third party; (e) If you are a qualified intellectual property complainant and you have filed a complaint, communicate it to the defendant at the defendant's request so that both parties can resolve any rights disputes; f) in the case of a transaction created on this Application Platform, if any party to the transaction fulfils or partially fulfils a transaction obligation and submits a request for disclosure of information, the Application has the right to decide to provide the User with the contact details of the counterparty to the transaction, etc. information to facilitate the completion of a transaction or the resolution of a dispute. (g) Other information that this Application deems appropriate in accordance with the laws, regulations or policies of the Website. The information and data about you collected by this Application will be stored on the servers of this Application and/or its affiliates and such information and data may be transferred to your country.
+
+KEDH 隐私政策
+
+KEDH 尊重并保护所有使用服务用户的个人隐私。为了给您提供更准确、更有个性化的服务，KEDH 会按照本隐私政策的规定使用和披露您的个人信息。但 KEDH 会以高度的谨慎对待这些信息。除本隐私政策另有规定外，在未征得您事先同意的情况下，KEDH 不会将这些信息对外披露或向第三方提供。KEDH 会不时更新本隐私政策。您同意 KEDH 服务协议即视为您同意本隐私政策全部内容。本隐私政策属于 KEDH 服务协议不可分割的一部分。
+
+信息的使用
+
+1. 限制性使用
+KEDH 不会向任何无关第三方提供、出售、出租、共享或交易您的个人信息，除非事先取得您的同意，或向第三方和 KEDH（含这些关联应用）单独或共同向您提供服务。在 KEDH 服务终止后，对所有此类材料的访问将被禁止。
+
+2. 禁止第三方行为
+KEDH 不允许任何第三方以任何方式收集、修改、出售或者无偿分发您的个人信息。如果任何 KEDH 平台用户从事上述活动，KEDH 有权立即终止与用户的服务合同。
+
+3. 服务使用
+为了向用户提供服务，KEDH 可能使用您的个人信息向您提供感兴趣的信息，包括但不限于发送关于产品和服务的信息，或者为方便 KEDH 的合作伙伴而向他们共享有关其产品和服务的信息（后者需要您的事先同意）。
+
+信息披露
+
+在以下情形下，KEDH 将根据您的个人意愿或者法律的要求全部或者部分地披露您的个人信息：
+
+1. 在获得您事先同意的情况下，向第三方披露；
+2. 为提供您要求的产品和服务，需要与第三方共享您的个人信息；
+3. 根据法律、法规或要求，向第三方或行政、司法机关披露；
+4. 如您违反中国法律、法规或者 KEDH 服务协议或相关规则，必须向第三方披露；
+5. 如您是适格的知识产权投诉人，并已提起投诉，应被告的要求，与被告沟通，以便双方解决权利纠纷；
+6. 在 KEDH 平台上的交易中，交易任何一方履行了或部分履行了交易义务并提出信息披露请求的，KEDH 有权决定向用户提供交易对方的联络方式等信息，以促成交易达成或解决纠纷；
+7. KEDH 根据法律、法规或网站政策认为适当的其他信息。
+
+信息存储
+
+KEDH 收集的有关您的信息和资料将保存在 KEDH 和/或其关联公司的服务器上。这些信息和资料可能被转移到您所在国家、地区或 KEDH 收集信息和资料所在地并在该地被访问、存储和展示。
+
+开发者：彭赛钰
+如对隐私政策有任何疑问，请联系开发者。
+
